@@ -1,0 +1,4 @@
+conf-dump
+ls "dir with spaces"
+cd %USERPROFILE%
+ls

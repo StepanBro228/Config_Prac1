@@ -1,0 +1,28 @@
+{"user": "Admin", "time": "2025-09-14T15:55:28.934264", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:55:28.938267", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:55:28.942701", "host": "RedmiBook-StepBro", "input": "cd $HOME", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:55:28.943705", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:56:25.405347", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:56:25.436371", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:56:25.440353", "host": "RedmiBook-StepBro", "input": "cd $HOME", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:56:25.441302", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:59:08.141212", "host": "RedmiBook-StepBro", "input": "ls \"fnrf fjrnjfn\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T15:59:16.800690", "host": "RedmiBook-StepBro", "input": "ls mrm ckmeo", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:38.245356", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:38.248041", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:38.251042", "host": "RedmiBook-StepBro", "input": "cd $HOME", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:38.252042", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:55.034534", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:55.036463", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:55.040484", "host": "RedmiBook-StepBro", "input": "cd %USERHOME%", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:01:55.041485", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:02:53.410148", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:02:53.412147", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:02:53.415147", "host": "RedmiBook-StepBro", "input": "cd %USERPROFILE%", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:02:53.416153", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:21:55.988599", "host": "RedmiBook-StepBro", "input": "ls \"mcmd vkfmvk vkmfk\"", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:22:08.021554", "host": "RedmiBook-StepBro", "input": "ls mkdm kmm kf,", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:39:17.508521", "host": "RedmiBook-StepBro", "input": "ls f", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T16:55:44.531664", "host": "RedmiBook-StepBro", "input": "ls vfolv fvkfm", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-14T17:02:48.086958", "host": "RedmiBook-StepBro", "input": "fcg", "ok": false, "error": "Ошибка: неизвестная команда 'fcg'"}
+{"user": "Admin", "time": "2025-09-14T17:21:00.265153", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
