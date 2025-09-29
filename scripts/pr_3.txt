@@ -1,0 +1,9 @@
+conf-dump
+ls
+cd ~
+ls /
+cd .
+cd ..
+ls .
+vfs-reload ./vfs/sample.xml
+ls /

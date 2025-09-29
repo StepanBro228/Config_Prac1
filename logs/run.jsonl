@@ -26,3 +26,47 @@
 {"user": "Admin", "time": "2025-09-14T16:55:44.531664", "host": "RedmiBook-StepBro", "input": "ls vfolv fvkfm", "ok": true, "error": null}
 {"user": "Admin", "time": "2025-09-14T17:02:48.086958", "host": "RedmiBook-StepBro", "input": "fcg", "ok": false, "error": "Ошибка: неизвестная команда 'fcg'"}
 {"user": "Admin", "time": "2025-09-14T17:21:00.265153", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:21:54.062760", "host": "RedmiBook-StepBro", "input": "ls ", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:22:00.586061", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:22:33.891200", "host": "RedmiBook-StepBro", "input": "cd", "ok": false, "error": "no path"}
+{"user": "Admin", "time": "2025-09-22T11:22:42.368594", "host": "RedmiBook-StepBro", "input": "cd home", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:22:45.588883", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:22:49.526302", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:23:05.958535", "host": "RedmiBook-StepBro", "input": "~", "ok": false, "error": "Ошибка: неизвестная команда '~'"}
+{"user": "Admin", "time": "2025-09-22T11:23:10.046178", "host": "RedmiBook-StepBro", "input": "ls ~", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:23:16.609451", "host": "RedmiBook-StepBro", "input": "cd ~", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:23:18.760374", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.246348", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.247347", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.248347", "host": "RedmiBook-StepBro", "input": "cd ~", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.249347", "host": "RedmiBook-StepBro", "input": "ls /", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.250347", "host": "RedmiBook-StepBro", "input": "cd .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.251591", "host": "RedmiBook-StepBro", "input": "cd ..", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.252593", "host": "RedmiBook-StepBro", "input": "ls .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:28:12.257058", "host": "RedmiBook-StepBro", "input": "vfs-reload ./vfs/sample.xml", "ok": false, "error": "load error"}
+{"user": "Admin", "time": "2025-09-22T11:28:39.334976", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:29:00.904946", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:29:13.406835", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:29:24.663478", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:29:40.230045", "host": "RedmiBook-StepBro", "input": "cd home", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:29:43.757618", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.475730", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.476745", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.477742", "host": "RedmiBook-StepBro", "input": "cd ~", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.478742", "host": "RedmiBook-StepBro", "input": "ls /", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.479742", "host": "RedmiBook-StepBro", "input": "cd .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.480742", "host": "RedmiBook-StepBro", "input": "cd ..", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.481742", "host": "RedmiBook-StepBro", "input": "ls .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T11:36:22.484741", "host": "RedmiBook-StepBro", "input": "vfs-reload ./vfs/sample.xml", "ok": false, "error": "load error"}
+{"user": "Admin", "time": "2025-09-22T11:37:12.480748", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T12:02:44.448425", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-22T12:02:44.453422", "host": "RedmiBook-StepBro", "input": "ls \"dir with spaces\"", "ok": false, "error": "no such path"}
+{"user": "Admin", "time": "2025-09-22T12:03:40.328582", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.923543", "host": "RedmiBook-StepBro", "input": "conf-dump", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.925109", "host": "RedmiBook-StepBro", "input": "ls", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.927102", "host": "RedmiBook-StepBro", "input": "cd ~", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.929096", "host": "RedmiBook-StepBro", "input": "ls /", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.930092", "host": "RedmiBook-StepBro", "input": "cd .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.932085", "host": "RedmiBook-StepBro", "input": "cd ..", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.933082", "host": "RedmiBook-StepBro", "input": "ls .", "ok": true, "error": null}
+{"user": "Admin", "time": "2025-09-29T11:14:54.945761", "host": "RedmiBook-StepBro", "input": "vfs-reload ./vfs/sample.xml", "ok": false, "error": "load error"}
