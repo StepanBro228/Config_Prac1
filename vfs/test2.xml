@@ -1,0 +1,10 @@
+<vfs>
+  <dir name="main">
+    <dir name="etc">
+      <file name="motd" encoding="base64">SGVsbG8sIFZGUyE=</file>
+    </dir>
+    <dir name="home">
+      <dir name="user"/>
+    </dir>
+  </dir>
+</vfs>
